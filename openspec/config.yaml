@@ -1,0 +1,35 @@
+schema: spec-driven
+
+# Project context: constraints that guide every OpenSpec artifact and workflow.
+context: |
+  Project: christmas-gift — a new, greenfield static web page.
+  Stack: React SPA built with Vite + TypeScript; no backend, no server-side rendering,
+  no runtime API or database. All content and assets ship in the static bundle.
+  Hosting: GitHub Pages, deployed automatically by a GitHub Actions workflow on push to `main`.
+  The site is served from a sub-path (https://<user>.github.io/christmas-gift/), so the
+  Vite `base` must be `/christmas-gift/` and every asset/link must respect that base path.
+  Routing: if more than one view is needed, use hash-based routing (or none) because
+  GitHub Pages cannot rewrite unknown paths to index.html.
+  The page must work well on mobile and desktop browsers.
+  Write all OpenSpec artifacts in Italian; code, identifiers and commit messages in English.
+
+# Per-artifact rules
+rules:
+  proposal:
+    - State explicitly what is out of scope
+    - Flag any change that would require a backend, secrets or a non-static runtime, since GitHub Pages cannot host it
+  design:
+    - Explain how the change stays compatible with the `/christmas-gift/` base path and static hosting
+    - Prefer small, well-known dependencies; justify any new package
+  tasks:
+    - Include a task to verify `npm run build` succeeds and the built output works under the base path (e.g. `npm run preview`)
+    - Keep tasks small enough to complete and verify in under 2 hours each
+
+# Per-operation guidance
+operations:
+  apply:
+    guidance:
+      - Run lint and build after implementing; report failures rather than hiding them
+  archive:
+    guidance:
+      - Confirm the GitHub Pages deploy workflow still builds before archiving
