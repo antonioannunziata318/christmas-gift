@@ -16,7 +16,7 @@
 ## 3. Fondale animato
 
 - [x] 3.1 Implementare il cielo notturno con gradiente e stelle scintillanti; verificare visivamente a 390x844 e 1920x1080
-- [ ] 3.2 Implementare la neve (fiocchi deterministici, meno fiocchi su schermi piccoli, solo `transform`); verificare fluidità in DevTools Performance con throttling CPU 4x
+- [x] 3.2 Implementare la neve (fiocchi deterministici, meno fiocchi su schermi piccoli, solo `transform`); verificare fluidità in DevTools Performance con throttling CPU 4x
 - [x] 3.3 Aggiungere il decoro di neve al suolo nella fascia inferiore; verificare che non causi scroll a 360x640
 
 ## 4. Scena del pacco e apertura
