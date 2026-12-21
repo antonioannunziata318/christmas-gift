@@ -427,7 +427,7 @@ body,
 
 .frame {
   --b: clamp(6px, 1.4vmin, 14px);
-  --ratio: 1.5573; /* 1168 / 750: photo with ~15% cropped from the bottom */
+  --ratio: 1.3364; /* 1152 / 862: full photo, no cropping */
   position: relative;
   margin: 0;
   width: min(100cqw, (100cqh - 2 * var(--b)) * var(--ratio) + 2 * var(--b));
@@ -442,7 +442,7 @@ body,
 }
 
 .frame__photo {
-  aspect-ratio: 1168 / 750;
+  aspect-ratio: 1152 / 862;
   overflow: hidden;
   border-radius: 2px;
   box-shadow:

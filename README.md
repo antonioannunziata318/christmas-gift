@@ -12,7 +12,7 @@ npm run build     # type-check + build in dist/
 npm run preview   # serve dist/: http://localhost:4173/christmas-gift/
 ```
 
-La foto mostrata è `src/assets/gift.jpg` (copia di `input/gift_1.jpg`).
+La foto mostrata è `src/assets/gift.jpg`, visualizzata intera (senza ritagli) nella cornice.
 
 ## Deploy
 

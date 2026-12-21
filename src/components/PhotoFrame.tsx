@@ -20,7 +20,7 @@ export function PhotoFrame() {
         </defs>
       </svg>
       <div className="frame__photo">
-        <img src={gift} alt="Il regalo: il nuovo piano di lavoro in acciaio inox della cucina" />
+        <img src={gift} alt="Il regalo: la lavapavimenti Tineco Floor One S7 e una caraffa in acciaio, incartati con un fiocco rosso" />
       </div>
       {CORNERS.map((corner) => (
         <PineSprig key={corner} className={`sprig sprig--${corner}`} />
