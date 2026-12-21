@@ -55,11 +55,11 @@ Dopo l'apertura la pagina SHALL mostrare in alto la scritta "Merry Christmas" in
 - **THEN** sono visibili la scritta "Merry Christmas", le lucine, la cornice decorata con la foto e il fondale innevato, e nessun altro testo
 
 ### Requirement: Presentazione della foto
-La foto del regalo SHALL essere mostrata il più grande possibile entro lo spazio disponibile mantenendo le proporzioni, senza deformazioni, con la sola parte inferiore ritagliata (circa il 15%) per escludere elementi di disturbo; i lati MUST NOT essere tagliati.
+La foto del regalo SHALL essere mostrata intera e il più grande possibile entro lo spazio disponibile, mantenendo le proporzioni originali e senza deformazioni; nessun lato della foto MUST essere tagliato.
 
 #### Scenario: Proporzioni preservate
 - **WHEN** la scena di svelamento è visibile a qualunque dimensione di finestra
-- **THEN** la foto non è deformata, i bordi laterali sono interi e manca solo la fascia inferiore
+- **THEN** la foto non è deformata e tutti e quattro i bordi sono interi, senza alcuna fascia ritagliata
 
 ### Requirement: Riduzione del movimento
 Quando il sistema dell'utente richiede movimento ridotto, la pagina SHALL disattivare o ridurre fortemente le animazioni continue (neve, oscillazione, scintillio) e SHALL rendere l'apertura una semplice dissolvenza.
@@ -69,11 +69,15 @@ Quando il sistema dell'utente richiede movimento ridotto, la pagina SHALL disatt
 - **THEN** non c'è neve in movimento né scintille e l'apertura mostra lo svelamento con una dissolvenza
 
 ### Requirement: Accessibilità della foto
-La foto SHALL avere un testo alternativo descrittivo e il pacco SHALL essere un controllo raggiungibile da tastiera con un'etichetta accessibile.
+La foto SHALL avere un testo alternativo descrittivo che corrisponda al regalo effettivamente mostrato, e il pacco SHALL essere un controllo raggiungibile da tastiera con un'etichetta accessibile.
 
 #### Scenario: Screen reader
 - **WHEN** un lettore di schermo legge la pagina
 - **THEN** annuncia il pacco come pulsante per aprire il regalo e, dopo lo svelamento, la descrizione della foto
+
+#### Scenario: Testo alternativo coerente con la foto
+- **WHEN** la foto del regalo viene sostituita
+- **THEN** il testo alternativo descrive il contenuto della nuova foto e non quello della precedente
 
 ### Requirement: Funzionamento come sito statico
 La pagina SHALL funzionare interamente come sito statico pubblicato su GitHub Pages sotto il percorso `/christmas-gift/`, senza richieste a servizi esterni oltre al caricamento del font, e SHALL restare leggibile anche se il font esterno non si carica.
